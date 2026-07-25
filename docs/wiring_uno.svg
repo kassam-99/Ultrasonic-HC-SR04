@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440">
+  <rect width="860" height="440" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="24" y="38" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111827">HC-SR04 to Arduino Uno wiring</text>
+  <text x="24" y="60" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Applies to: Ultrasonic_Simple.ino and Ultrasonic_Advanced_Arduino.ino</text>
+
+  <!-- HC-SR04 component -->
+  <rect x="70" y="100" width="200" height="200" rx="10" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <text x="170" y="128" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">HC-SR04</text>
+  <text x="170" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">ultrasonic distance sensor</text>
+  <circle cx="270" cy="168" r="4" fill="#24292f"/>
+  <circle cx="270" cy="200" r="4" fill="#24292f"/>
+  <circle cx="270" cy="232" r="4" fill="#24292f"/>
+  <circle cx="270" cy="264" r="4" fill="#24292f"/>
+  <text x="258" y="172" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">VCC</text>
+  <text x="258" y="204" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">TRIG</text>
+  <text x="258" y="236" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">ECHO</text>
+  <text x="258" y="268" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GND</text>
+
+  <!-- Arduino Uno component -->
+  <rect x="560" y="100" width="230" height="200" rx="10" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <text x="675" y="128" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Arduino Uno</text>
+  <text x="675" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">5V AVR board</text>
+  <circle cx="560" cy="168" r="4" fill="#24292f"/>
+  <circle cx="560" cy="200" r="4" fill="#24292f"/>
+  <circle cx="560" cy="232" r="4" fill="#24292f"/>
+  <circle cx="560" cy="264" r="4" fill="#24292f"/>
+  <text x="572" y="172" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">5V</text>
+  <text x="572" y="204" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">A4</text>
+  <text x="572" y="236" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">A5</text>
+  <text x="572" y="268" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GND</text>
+
+  <!-- Wires -->
+  <path d="M270 168 H560" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M270 200 H560" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M270 232 H560" fill="none" stroke="#9333ea" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M270 264 H560" fill="none" stroke="#111827" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Wire labels -->
+  <text x="415" y="172" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="6">5V</text>
+  <text x="415" y="204" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#16a34a" paint-order="stroke" stroke="#ffffff" stroke-width="6">TRIG</text>
+  <text x="415" y="236" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9333ea" paint-order="stroke" stroke="#ffffff" stroke-width="6">ECHO</text>
+  <text x="415" y="268" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND</text>
+
+  <!-- Callout -->
+  <rect x="70" y="326" width="720" height="52" rx="6" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="84" y="348" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">Note: A4/A5 are also the Uno's I2C pins (SDA/SCL). Don't combine these sketches with I2C</text>
+  <text x="84" y="366" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">devices — move TRIG_PIN / ECHO_PIN to other free digital pins first.</text>
+
+  <!-- Legend -->
+  <rect x="70" y="404" width="12" height="12" fill="#dc2626"/>
+  <text x="88" y="414" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">5V</text>
+  <rect x="140" y="404" width="12" height="12" fill="#111827"/>
+  <text x="158" y="414" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">GND</text>
+  <rect x="225" y="404" width="12" height="12" fill="#16a34a"/>
+  <text x="243" y="414" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">TRIG (A4)</text>
+  <rect x="345" y="404" width="12" height="12" fill="#9333ea"/>
+  <text x="363" y="414" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">ECHO (A5)</text>
+</svg>
