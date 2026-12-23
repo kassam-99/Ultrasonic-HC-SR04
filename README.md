@@ -104,3 +104,8 @@ Wiring diagrams for this project are in `docs/`. Real build photos go in `docs/p
 | Random spikes or jitter | Off-axis reflections inside the 15° cone, soft/angled target, or pinging faster than ~60 ms; increase `READ_INTERVAL_MS` and aim at a flat surface. |
 | Garbage in Serial Monitor | Wrong baud rate — 9600 for Uno sketches, 115200 for ESP32. |
 | Nothing on A4/A5 (Uno) | Another library is claiming the I2C pins; move `TRIG_PIN`/`ECHO_PIN` to free digital pins. |
+
+---
+
+Built by **Kassam Dakhlalah** - Robotics & AI Developer, Dubai UAE. 
+Portfolio: **[kassam-dakhlalah.com](https://kassam-dakhlalah.com)** | [CV](https://kassam-dakhlalah.com/assets/Kassam-Dakhlalah-CV.pdf)
