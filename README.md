@@ -23,6 +23,19 @@ name to match the sketch name). Open the folder of the variant you want.
 - Jumper wires; for ESP32 additionally two resistors for a voltage divider
   (e.g. 1 kΩ + 2 kΩ), or a 3.3V-compatible module (HC-SR04P / RCWL-1601)
 
+### Parts
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%"><img src="docs/components/hcsr04.jpg" width="200" alt="HC-SR04 ultrasonic sensor"><br><b>HC-SR04</b><br>Distance sensor</td>
+    <td align="center" valign="top" width="25%"><img src="docs/components/arduino_uno.jpg" width="200" alt="Arduino Uno R3"><br><b>Arduino Uno</b><br>Board for the two Uno sketches</td>
+    <td align="center" valign="top" width="25%"><img src="docs/components/esp32.jpg" width="200" alt="ESP32 dev board"><br><b>ESP32 dev board</b><br>Board for <code>Ultrasonic_Advanced_ESP32</code></td>
+    <td align="center" valign="top" width="25%"><img src="docs/components/resistors.jpg" width="200" alt="Through-hole resistors"><br><b>Resistors</b><br>1 kΩ and 2 kΩ divider for ECHO, ESP32 only</td>
+  </tr>
+</table>
+
+The photos show the type of part, not this exact build. Credits: [docs/CREDITS.md](docs/CREDITS.md).
+
 ### Wiring — Arduino Uno (`Ultrasonic_Simple`, `Ultrasonic_Advanced_Arduino`)
 
 | HC-SR04 pin | Uno pin |
@@ -32,7 +45,13 @@ name to match the sketch name). Open the folder of the variant you want.
 | ECHO | A5 |
 | GND | GND |
 
-![HC-SR04 to Arduino Uno wiring](docs/wiring_uno.svg)
+**Wiring picture**
+
+![HC-SR04 to Arduino Uno wiring](docs/wiring_uno.png)
+
+**Schematic**
+
+![HC-SR04 to Arduino Uno wiring, schematic](docs/schematic_uno.svg)
 
 A4/A5 are used as ordinary digital pins here. Note they are also the Uno's
 I2C pins (SDA/SCL), so don't combine these sketches with I2C devices
@@ -47,7 +66,13 @@ without moving the sensor to other pins (change `TRIG_PIN` / `ECHO_PIN`).
 | ECHO | GPIO 19 — **through a voltage divider, see warning** |
 | GND | GND |
 
-![HC-SR04 to ESP32 wiring with voltage divider](docs/wiring_esp32.svg)
+**Wiring picture**
+
+![HC-SR04 to ESP32 wiring with voltage divider](docs/wiring_esp32.png)
+
+**Schematic**
+
+![HC-SR04 to ESP32 wiring with voltage divider, schematic](docs/schematic_esp32.svg)
 
 > **Warning — 5V echo signal:** The HC-SR04 drives its ECHO output at 5V,
 > but ESP32 GPIOs are 3.3V and not 5V-tolerant. Connect ECHO to GPIO 19
@@ -88,7 +113,7 @@ instead of a bogus `0.00 cm` reading.
 
 ## Photos
 
-Wiring diagrams for this project are in `docs/`. Real build photos go in `docs/photos/`.
+Wiring pictures, schematics and part photos are in `docs/`. Photos of the real build go in `docs/photos/`.
 
 <!-- Drop photos of your build into docs/photos/ and uncomment:
 ![Assembled build](docs/photos/build.jpg)
